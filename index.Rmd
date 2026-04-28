@@ -1,0 +1,63 @@
+---
+title: "Final Portfolio"
+author: "Anthony Ferraro, Lauren Moylan, Anna Weiss"
+output:
+  html_document:
+    df_print: paged
+linkcolor: blue
+urlcolor: blue
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+### Project 1: Examing Fruit Prices
+
+Our data set is from the US Department of Agriculture, focusing on the average 
+national cost of various fruits in 2023.Based on the multiple graphs looking at 
+each variable individually as well as together, we found many correlations 
+between the variables. First, we learned that dried fruit is on average the most 
+expensive fruit while fresh fruit tends to have the largest range of retail 
+price. On the other end, we learned that canned fruit and juiced fruit tends to 
+have the cheapest average retail price. Furthermore, we learned that both canned 
+fruit and juiced fruit  tend to be sold in the same size proportional to a cup. 
+Dried  fruit tends to be the smallest of the forms and frozen fruit falls right 
+in the  middle. So to with the average price, fresh fruit has the widest range 
+in size proportional to a cup. 
+
+Link to the Project: [Project 1](https://asweiss333.github.io/GitHubProject/Project_1.html)
+
+## Project 2: Examing Los Angeles Museum Visitors
+
+This data set looks at the number of visitors per month at various museums in 
+El-Pueblo, Los Angeles including Avila Adobe, Chinese American Museum, Firehouse
+Museum, and many other museums. We analyzed the relationship between the
+date and the number  of visitors at the America Tropical Interpretive Center. 
+The sample size for this data set is 138, meaning it accounts for 138 months of 
+visitors.  From the graphs we created to examine the relationships between date 
+and number of visitors, we learned that there has been a decline in the amount 
+of visitors to the museum between the years of 2015 and 2025. There is also a 
+drop to 0 visitors in the year 2020, lining up with the year of the pandemic. 
+From our graphs analyzing the popularity of museum visits across month, we 
+learned that May, June, and July have the highest amount of visitors per month 
+at America Tropical Interpretive Center Museum and February, December, and 
+September have the least amount of visitors. 
+
+Link to the Project: [Project 2](https://lmoylan-11.github.io/Final-Project-2/Final-Project-2.html)
+
+
+### Project 3: Examining Football Rushing Stats
+
+For this project, we looked at football data from the years 2024 and 2025. 
+Specifically, we looked rushing data for these years. We wanted to examine how 
+yards per attempt is impacted by age. From our graph, we learned that it is hard
+to find a significant difference among rushing performance year over year for 
+players under the age of 27. There are many different outcomes, with players 
+increasing or decreasing their production with no real pattern. However, it is 
+possible that at age 27 or older, rushers start to see more of a significant 
+drop-off as out of the 9 rushersage 27 or older that we have multiple seasons of 
+data for, 7 of them got worse or stayed the same.
+
+Link to the Project: [Project 3](https://aferraro722.github.io/Project-3/Project-3.html)
+
